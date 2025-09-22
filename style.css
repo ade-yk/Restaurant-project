@@ -1,0 +1,34 @@
+.hero {
+  background-image: url("spencer-davis-5dsZnCVDHd0-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.menu-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+.footer a {
+  color: white;
+  margin: 0 10px;
+}
+.herotext {
+  color: black;
+  font-size: 60px;
+}
+.herofont {
+  color: black;
+  font-size: 32px;
+}
